@@ -1,4 +1,4 @@
-﻿# scoop-localsutra
+# scoop-localsutra
 
 Bucket for LocalSutra AI.
 
@@ -7,4 +7,4 @@ scoop bucket add localsutra https://github.com/shahvatsalofficial/scoop-localsut
 scoop install localsutra
 ```
 
-The manifest hashes GitHub tag archive v0.6.1.zip. This is not an official Scoop bucket. Node.js 22 or newer is required.
+The manifest hashes GitHub tag archive v0.6.2.zip. This is not an official Scoop bucket. Node.js 22 or newer is required.
